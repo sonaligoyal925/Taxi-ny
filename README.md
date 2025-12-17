@@ -43,5 +43,3 @@ The pipeline ingests raw data, performs structured transformations using Apache 
 - **Language:** Python (PySpark)  
 
 ---
-
-## 📂 Project Structure
