@@ -43,3 +43,46 @@ The pipeline ingests raw data, performs structured transformations using Apache 
 - **Language:** Python (PySpark)  
 
 ---
+## Key Features
+- End-to-end **ELT pipeline** on Azure  
+- Implementation of **Medallion Architecture**  
+- **Delta Lake** for ACID transactions and schema evolution  
+- Optimized Spark transformations for performance  
+- Data quality checks in Silver layer  
+- Analytics-ready datasets in Gold layer  
+
+---
+
+## Use Cases
+- Business intelligence and reporting  
+- Data analytics dashboards  
+- Feature engineering for ML pipelines  
+- Large-scale data processing  
+
+---
+
+## How to Run
+1. Upload raw data to **Azure Blob Storage**
+2. Configure **Azure Data Factory** to trigger Databricks notebooks
+3. Execute notebooks in sequence:
+   - Bronze → Silver → Gold
+4. Query Gold layer Delta tables for analytics
+
+---
+
+## Learning Outcomes
+- Hands-on experience with **ELT pipelines**
+- Practical understanding of **Medallion Architecture**
+- Working with **Azure Databricks and Delta Lake**
+- Optimizing Spark jobs for large datasets
+- Cloud data engineering best practices
+
+---
+
+## Data Quality & Reliability
+- Schema validation
+- Null and duplicate handling
+- Partitioned Delta tables
+- Fault-tolerant Spark execution
+
+---
